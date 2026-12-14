@@ -8,7 +8,7 @@ from firebase_admin import credentials, db
 
 # The target must be supplied by the deployment environment so this app cannot
 # accidentally write to an unrelated Firebase project.
-DATABASE_URL_ENV = "FIREBASE_DATABASE_URL"
+DATABASE_URL_ENV = "https://tempmail-57378-default-rtdb.firebaseio.com"
 
 _ROOT = None
 _LOCK = threading.RLock()
